@@ -11,3 +11,7 @@ The [source page ledger](books/images.csv) records how to find each scanned page
 Counted white-line pages n8 to n45 read; alphabets on n32 to n35 not read (Stafróf issue). Black-line pages n15, n17, n18, n20, n26, n40, n43, n45 left for redo.
 
 The historical designs are public domain. This repository includes the extracted grids and links to the scans. See the [catalogue record](metadata/catalogue.json) for scan terms.
+
+## CEPR reconstruction matches
+
+The [plate index](books/cepr-plate-index.csv) lists every plate in *Design Elements of Renaissance Embroidery*, vol. 1 with a `[SL]` attribution. The [alignment ledger](books/cepr-aligned-excerpts.csv) records the source scans and crop coordinates for the reviewed excerpt matches. The gallery shows one comparison per historical grid. The Sainte-Lucie grid from scan n36 also has a separately recorded match to CEPR plate 89. A match establishes a design correspondence. The specific copy CEPR used remains unverified.
