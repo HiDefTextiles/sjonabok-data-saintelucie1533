@@ -2,7 +2,7 @@
 
 This draft contains 52 existing Sjónabók grids. The chart ledger contains 8 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-saintelucie1533/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-saintelucie1533/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/sainctelucie1533livrebnfbpt6k15108450)
 
