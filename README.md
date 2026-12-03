@@ -6,7 +6,7 @@ This draft contains 52 existing Sjónabók grids. The chart ledger contains 8 en
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/sainctelucie1533livrebnfbpt6k15108450)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 Counted white-line pages n8 to n45 read; alphabets on n32 to n35 not read (Stafróf issue). Black-line pages n15, n17, n18, n20, n26, n40, n43, n45 left for redo.
 
