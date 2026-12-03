@@ -17,3 +17,14 @@ The historical designs are public domain. This repository includes the extracted
 The [plate index](books/cepr-plate-index.csv) lists every plate in *Design Elements of Renaissance Embroidery*, vol. 1 with a `[SL]` attribution. The [alignment ledger](books/cepr-aligned-excerpts.csv) records the source scans and crop coordinates for the reviewed excerpt matches. The gallery shows one comparison per historical grid. The Sainte-Lucie grid from scan n36 also has a separately recorded match to CEPR plate 89. A match establishes a design correspondence. The specific copy CEPR used remains unverified.
 
 The second matching pass identified the floral-geometric ribbon on CEPR plate 77 and the interlaced diamond excerpt repeated on CEPR plates 40 and 42. Plates 40 and 42 align to the same part of scan n30. The gallery shows plate 40 on that historical grid’s card.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
